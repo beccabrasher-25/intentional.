@@ -2,3 +2,5 @@
 
 /* Keep content inside the system safe viewport; avoid status-bar overlap. */
 header{padding-top:16px;}
+
+html,body{height:100%;overflow:hidden}body{display:flex;flex-direction:column;height:100dvh;background:#e9dfd0}.status-spacer{flex:none;height:calc(env(safe-area-inset-top, 0px) + 36px);background:#e9dfd0}.scroll-shell{flex:1;min-height:0;overflow-y:auto;overscroll-behavior-y:contain}header{padding-top:8px}main{padding-bottom:20px}nav{position:relative;flex:none;padding-bottom:calc(6px + env(safe-area-inset-bottom, 0px))}
