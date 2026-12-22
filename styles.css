@@ -4,3 +4,9 @@
 header{padding-top:16px;}
 
 html,body{height:100%;overflow:hidden}body{display:flex;flex-direction:column;height:100dvh;background:#e9dfd0}.status-spacer{flex:none;height:calc(env(safe-area-inset-top, 0px) + 36px);background:#e9dfd0}.scroll-shell{flex:1;min-height:0;overflow-y:auto;overscroll-behavior-y:contain}header{padding-top:8px}main{padding-bottom:20px}nav{position:relative;flex:none;padding-bottom:calc(6px + env(safe-area-inset-bottom, 0px))}
+
+/* 1.2 responsive controls */
+main,header,.card,.stack,.line,.grid,.week,details{min-width:0;max-width:100%}main,header{width:100%}.stack{grid-template-columns:minmax(0,1fr)}input,select,textarea{max-width:100%;min-width:0}input[type=date],input[type=time]{display:block;width:100%;min-width:0;max-width:100%;-webkit-appearance:none;appearance:none}input::-webkit-date-and-time-value{text-align:left;min-width:0}.task span{overflow-wrap:anywhere;min-width:0}.week button{min-width:0}.line>button{flex-shrink:0}.spaced{margin-top:18px}.progress-title{font-size:clamp(17px,5.2vw,25px);letter-spacing:-.4px}.scroll-shell{overflow-x:hidden}.undo{width:100%;background:#cedbc5}.line>button.secondary{padding:8px}.card>details+button{margin-top:14px}header button{font-size:13px}
+
+/* 1.2.1: suppress double-tap zoom while preserving pinch zoom */
+html,body,.scroll-shell,button,input,select,textarea,label,summary{touch-action:manipulation}input,select,textarea{font-size:16px}.movement-controls{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px}.movement-controls button{min-width:0;padding:6px}.grid .card>button{width:100%}
